@@ -80,7 +80,7 @@ fun LotListScreen(viewModel: LotListViewModel, onLotClick: (Int) -> Unit, dark: 
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         AuMark()
                         Spacer(Modifier.width(12.dp))
-                        Text("AU Parking", style = MaterialTheme.typography.titleLarge)
+                        Text("AU ParkMark", style = MaterialTheme.typography.titleLarge)
                     }
                 },
                 actions = {

@@ -347,7 +347,7 @@ fun AuMark(modifier: Modifier = Modifier) {
     val dark = TicketColors.current.ground.luminance() < 0.5f
     Image(
         painterResource(R.drawable.au_mark),
-        contentDescription = null, // decorative: the title next to it already says "AU Parking"
+        contentDescription = null, // decorative: the title next to it already says "AU ParkMark"
         colorFilter = ColorFilter.tint(if (dark) TicketColors.current.ink else AuBlue),
         modifier = modifier.height(22.dp).aspectRatio(2f),
     )
